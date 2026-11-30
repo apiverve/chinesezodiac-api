@@ -1,6 +1,6 @@
 # [Chinese Zodiac API](https://apiverve.com/marketplace/chinesezodiac?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st.
+Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st. For entertainment purposes only.
 
 The Chinese Zodiac API provides a simple, reliable way to integrate chinese zodiac functionality into your applications. Built for developers who need production-ready chinese zodiac capabilities without the complexity of building from scratch.
 

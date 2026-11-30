@@ -4,7 +4,8 @@ info:
   description: >-
     Chinese Zodiac returns the zodiac animal, element, and characteristics for
     any birth date. Accurately accounts for the Chinese lunar calendar - the
-    zodiac year starts on Chinese New Year, not January 1st.
+    zodiac year starts on Chinese New Year, not January 1st. For entertainment
+    purposes only.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -28,7 +29,10 @@ paths:
           schema:
             type: string
           required: true
-          description: The date in YYYY-MM-DD format (years 1900-2100)
+          description: >-
+            The date in YYYY-MM-DD format (years 1900-2100). A year alone (1985)
+            returns that year's animal, with a note that births before its
+            Chinese New Year belong to the previous animal
           example: '1990-01-15'
       responses:
         '200':
