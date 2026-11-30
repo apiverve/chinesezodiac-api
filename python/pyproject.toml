@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-chinesezodiac"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st."
+description = "Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st. For entertainment purposes only."
 keywords = ["chinese zodiac", "zodiac animal", "lunar year", "chinese astrology", "shengxiao"]
 readme = "README.md"
 requires-python = ">=3.9"
