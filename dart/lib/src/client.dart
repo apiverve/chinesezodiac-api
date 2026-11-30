@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/chinesezodiac?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [date] (required) - The date in YYYY-MM-DD format (years 1900-2100) [format: date]
+/// * [date] (required) - The date in YYYY-MM-DD format (years 1900-2100). A year alone (1985) returns that year's animal, with a note that births before its Chinese New Year belong to the previous animal [format: date]
 class ChinesezodiacClient {
   final String apiKey;
   final String baseUrl;

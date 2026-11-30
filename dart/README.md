@@ -1,6 +1,6 @@
 # Chinese Zodiac API - Dart/Flutter Client
 
-Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st.
+Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st. For entertainment purposes only.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_chinesezodiac.svg)](https://pub.dev/packages/apiverve_chinesezodiac)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_chinesezodiac: ^1.2.6
+  apiverve_chinesezodiac: ^1.2.7
 ```
 
 Then run:
