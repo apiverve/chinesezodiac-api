@@ -1,6 +1,6 @@
 # Chinese Zodiac API
 
-Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st.
+Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st. For entertainment purposes only.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/chinesezodiac.svg)](https://www.npmjs.com/package/@apiverve/chinesezodiac)
 
