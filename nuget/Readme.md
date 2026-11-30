@@ -1,7 +1,7 @@
 Chinese Zodiac API
 ============
 
-Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st.
+Chinese Zodiac returns the zodiac animal, element, and characteristics for any birth date. Accurately accounts for the Chinese lunar calendar - the zodiac year starts on Chinese New Year, not January 1st. For entertainment purposes only.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.ChineseZodiac.svg)](https://www.nuget.org/packages/APIVerve.API.ChineseZodiac)

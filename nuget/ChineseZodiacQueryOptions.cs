@@ -11,7 +11,7 @@ namespace APIVerve.API.ChineseZodiac
     public class ChineseZodiacQueryOptions
     {
         /// <summary>
-        /// The date in YYYY-MM-DD format (years 1900-2100)
+        /// The date in YYYY-MM-DD format (years 1900-2100). A year alone (1985) returns that year's animal, with a note that births before its Chinese New Year belong to the previous animal
         /// </summary>
         [JsonProperty("date")]
         public string Date { get; set; }
